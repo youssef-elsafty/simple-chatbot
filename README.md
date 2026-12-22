@@ -85,6 +85,15 @@ This project is licensed under the **MIT License**. For more details, please che
 
 ---
 
+## 👥 Team
+
+This was a team project by:
+
+- Youssef Elsafty ([@youssef-elsafty](https://github.com/youssef-elsafty))
+- Abdelrahman Sami ([@abdelrahman-abozarifa04](https://github.com/abdelrahman-abozarifa04))
+- Ahmed Elshafei
+- Abdelrahman Ahmed ([@Abdelrahman5ames](https://github.com/Abdelrahman5ames))
+
 ## 📬 Contact
 
 For any questions, suggestions, or issues, feel free to reach out to [as0144549@gmail.com](mailto:as0144549@gmail.com).
