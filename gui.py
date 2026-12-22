@@ -55,6 +55,7 @@ class ChatBotApp(tk.Tk):
         user_input = self.entry_user_input.get()
         if user_input.lower() == 'quit':
             self.quit()
+            return
         best_match = find_best_match(user_input, [q["question"] for q in self.knowledge_base["questions"]])
         if best_match:
             answer = get_answer_for_question(best_match, self.knowledge_base)

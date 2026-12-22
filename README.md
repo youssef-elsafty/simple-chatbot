@@ -1,67 +1,45 @@
 
 # 🤖 Simple Chatbot
 
-Welcome to the **Simple Chatbot** project! This Python-based chatbot is designed to interact with users in a conversational manner, offering an excellent starting point for understanding **Natural Language Processing (NLP)** and chatbot development. The bot provides a fun and easy-to-follow introduction to creating interactive applications.
+[![tests](https://github.com/youssef-elsafty/simple-chatbot/actions/workflows/tests.yml/badge.svg)](https://github.com/youssef-elsafty/simple-chatbot/actions/workflows/tests.yml)
+
+Welcome to the **Simple Chatbot** project! It is a small rule-based chatbot in Python that matches your question with the closest one it knows, and learns new answers from you.
 
 ---
 
 ## ⚙️ Features
 
-- **User Interaction**: Responds to user input in a conversational way, handling basic text-based conversations.
-- **Predefined Responses**: Uses a set of pre-made responses to answer common queries.
-- **Keyword Recognition**: Identifies keywords in user input to deliver relevant answers.
-- **Extensible Design**: Easy to add new rules and responses, making it adaptable and upgradeable.
+- **Desktop chat window** built with Tkinter
+- **Fuzzy matching**: finds the closest known question, so small typos still work
+- **Learns new answers**: when it does not know a question, it asks you for the answer and saves it
+- **Simple storage**: questions and answers live in `knowledge_base.json`
 
 ---
 
 ## 🛠️ Technologies Used
 
-- **Language**: Python
-- **Libraries**:
-  - **NLTK**: The Natural Language Toolkit for basic text processing and language analysis.
-  - **Regular Expressions**: Used for identifying keywords and patterns within the user input.
+- **Language**: Python 3.10 or newer
+- **Libraries**: only the standard library (`tkinter`, `difflib`, `json`)
 
 ---
 
-## 📥 Installation and Setup
+## 📥 Run it
 
-### Clone the Repository
+```bash
+git clone https://github.com/youssef-elsafty/simple-chatbot.git
+cd simple-chatbot
+python gui.py
+```
 
-1. **Clone the repository:**
+On Linux you may need to install Tkinter first: `sudo apt install python3-tk`.
 
-    ```bash
-    git clone https://github.com/abdelrahman-abozarifa04/simple-chatbot.git
-    ```
+Type a question and press Enter. Type `quit` to close the window.
 
-2. **Navigate to the project directory:**
+## 🧪 Tests
 
-    ```bash
-    cd simple-chatbot
-    ```
-
-### Install Dependencies
-
-3. **Install required dependencies:**
-
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-### Run the Chatbot
-
-4. **Start the chatbot by running the Python script:**
-
-    ```bash
-    python chatbot.py
-    ```
-
----
-
-## 🗣️ Usage
-
-1. **Start the chatbot**: Execute the Python script to initiate the bot.
-2. **Interact with the chatbot**: Type your questions or statements.
-3. **Get responses**: The chatbot will reply based on pre-established rules and keywords.
+```bash
+python -m unittest
+```
 
 ---
 
@@ -81,7 +59,7 @@ Contributions are more than welcome! Feel free to fork this repository, make you
 
 ## 📜 License
 
-This project is licensed under the **MIT License**. For more details, please check out the [LICENSE](LICENSE) file.
+This project is licensed under the **MIT License**.
 
 ---
 
